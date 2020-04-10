@@ -1,5 +1,7 @@
 Implementation  (training and testing codes & results) in an unified project of CNN-based single image super-resolution algorithms.
 
+For fast training, it's only trained at scaling ratio 4.
+
 If you have any suggestions, please kindly send an e-mail to yuan.ma@whut.edu.cn.
 
 ## Requirements
