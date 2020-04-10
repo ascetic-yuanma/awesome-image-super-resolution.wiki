@@ -1,5 +1,4 @@
-# awesome-image-super-resolution
-Implementation (training and testing codes & results) in a unified project of CNN-based single image super-resolution algorithms.
+Implementation  (training and testing codes & results) in an unified project of CNN-based single image super-resolution algorithms.
 
 If you have any suggestions, please kindly send an e-mail to yuan.ma@whut.edu.cn.
 
